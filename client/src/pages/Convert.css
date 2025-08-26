@@ -1,0 +1,24 @@
+/* src/pages/Convert.css */
+.convert {
+  padding: 2rem;
+  text-align: center;
+}
+input {
+  padding: 0.5rem;
+  width: 60%;
+  max-width: 400px;
+}
+button {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+}
+.gesture-output {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+.gesture-output img {
+  width: 100px;
+}

@@ -1,0 +1,28 @@
+.auth-container {
+  max-width: 400px;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+input {
+  display: block;
+  width: 100%;
+  margin: 1rem 0;
+  padding: 0.5rem;
+}
+button {
+  padding: 0.5rem 1rem;
+  margin-top: 1rem;
+}
+.auth-options {
+  margin-top: 1rem;
+}
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+  .auth-container {
+    padding: 1rem;
+  }
+}
